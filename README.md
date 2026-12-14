@@ -1,7 +1,11 @@
+<img align="left" width="96" height="96" src="docs/icon.png" alt="JMGO Profiles">
+
 # JMGO Profiles
 
 Picture profiles for JMGO laser projectors: save and apply SDR / HDR / Dolby Vision calibrations.
 Профили изображения проекторов JMGO — [по-русски ниже](#по-русски).
+
+<br clear="left">
 
 **Download:** [latest release](../../releases/latest) — `JMGO_Profiles_V<version>.apk`, installs on the projector.
 
